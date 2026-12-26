@@ -1,0 +1,85 @@
+{
+  "name": "Nuclear power plant shutdown",
+  "timeline": [
+    {
+      "text": "Time of attack：2008/3",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "Internal attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "computers that monitor and control data in a network",
+      "type": "sequence_asset",
+      "state": "CIA Losses",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "Control system",
+      "type": "sequence_asset",
+      "state": "Be reset",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Security system",
+      "type": "sequence_asset",
+      "state": "normal",
+      "state_type": 1
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Hatch Nuclear Power plant Unit 2",
+      "type": "sequence_asset",
+      "state": "Shut down",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Make software updates"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Reset related data in the control network"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 4,
+      "direction": "vertical",
+      "label": "Absence of data"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 4,
+      "direction": "vertical",
+      "label": "(It is believed that the water level of the reactor reservoir suddenly dropped, automatically shutting down the entire unit)"
+    }
+  ]
+}
+
