@@ -1,0 +1,260 @@
+{
+  "name": "索伦之眼攻击事件",
+  "timeline": [
+    {
+      "text": "攻击时间：2016年",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "VPN firewall device",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "VPN firewall device",
+      "type": "sequence_component",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Domain Control Server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Domain Control Server",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 4,
+      "name": "Domain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 4,
+      "name": "Domain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 5,
+      "column": 3,
+      "name": "Security Administration Server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 6,
+      "column": 3,
+      "name": "Upgrade service for the security management server",
+      "type": "sequence_component",
+      "state": "CIA sabotage",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 6,
+      "column": 4,
+      "name": "Domain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 7,
+      "column": 4,
+      "name": "omain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "12",
+      "row": 8,
+      "column": 4,
+      "name": "omain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "13",
+      "row": 9,
+      "column": 4,
+      "name": "A USB stick that isolates the user of the net",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "14",
+      "row": 10,
+      "column": 4,
+      "name": "Clients in the isolated net",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "15",
+      "row": 11,
+      "column": 4,
+      "name": "Clients in the isolated net",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "16",
+      "row": 12,
+      "column": 4,
+      "name": "Domain-controlled clients",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Exploit firewall 0Day vulnerability"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "unknown"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the system service 0Day vulnerability"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant the Eye of Sauron stealing module"
+    },
+    {
+      "source": "3",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the system service 0Day vulnerability"
+    },
+    {
+      "source": "3",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Tampering with the upgrade configuration to replace the updater with the malicious Sauron's Eye control module"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Access with domain-controlled permissions"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implantation of the Sauron's Eye control module"
+    },
+    {
+      "source": "9",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Wait for normal updates to the security program"
+    },
+    {
+      "source": "9",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Launch of the Sauron's Eye control module"
+    },
+    {
+      "source": "9",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Steal sensitive data such as document files and login credentials"
+    },
+    {
+      "source": "9",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Infection of newly accessed removable media"
+    },
+    {
+      "source": "9",
+      "target": "14",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the 0Day vulnerability in shortcut file parsing"
+    },
+    {
+      "source": "9",
+      "target": "15",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Install the Sauron's Eye control module"
+    },
+    {
+      "source": "9",
+      "target": "16",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Steal sensitive data such as document files and login credentials"
+    }
+  ]
+}

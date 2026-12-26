@@ -1,0 +1,100 @@
+{
+  "name": "Black",
+  "timeline": [
+    {
+      "text": "Time of attack：2022/4",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "攻击者",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "受害者终端",
+      "type": "sequence_asset",
+      "state": "被欺骗",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "受害者终端",
+      "type": "sequence_asset",
+      "state": "被入侵",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "受害者终端",
+      "type": "sequence_asset",
+      "state": "影响严重I",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "网络中的其他终端",
+      "type": "sequence_asset",
+      "state": "被入侵",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "网络中的其他终端",
+      "type": "sequence_asset",
+      "state": "被勒索",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "邮件钓鱼攻击"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "利用CVE-2022-30190"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "投递spider.dll"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "利用psexec"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "投递Black Basta"
+    }
+  ]
+}

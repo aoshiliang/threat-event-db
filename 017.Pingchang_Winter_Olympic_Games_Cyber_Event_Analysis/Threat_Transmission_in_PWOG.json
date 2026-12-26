@@ -1,0 +1,116 @@
+{
+  "name": "OlympicDestroyer",
+  "timeline": [
+    {
+      "text": "攻击时间：2017/12",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "ski resort hotel server",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "ski resort hotel server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 4,
+      "name": "Pyeongchang2018.com server",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 5,
+      "name": "IT service provider (Atos.net)",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Phishing emails"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Make use of Word document macro code"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using worm virus"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "(Download meterpreter)"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using worm virus"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using worm virus"
+    }
+  ]
+}

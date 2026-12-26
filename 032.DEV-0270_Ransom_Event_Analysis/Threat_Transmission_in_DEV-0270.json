@@ -1,0 +1,117 @@
+{
+  "name": "DEV-0270",
+  "timeline": [
+    {
+      "text": "Time of attack：2022/8",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Other terminals on the same network",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other terminals on the same network",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Other terminals on the same network",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Network scanning"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Means of attack unknown"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Using the process injection power"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Utilize RDP services"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send WMIExec"
+    },
+    {
+      "source": "4",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send DiskCryptor"
+    }
+  ]
+}
+

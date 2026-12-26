@@ -1,0 +1,92 @@
+{
+  "name": "APT-C-23",
+  "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in&Entire Systems"],
+      ["Involved Assets&in Entire Systems"],
+      ["Affected Assets Beyond\n&Entire Systems"]
+    ],
+    "edges": [
+     "Attack&Directly Affect",
+     "Threat&Transmission",
+     "Threat&Transmission",
+      "Threat&Transmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2022/10",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "High-value Israeli target terminals",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "High-value Israeli target mobile terminal",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "High-value Israeli target PC terminal",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Cheat"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "In many cases, chats revolve around a sexual theme, with attackers suggesting victims use “more secure” communication and a specified Android app."
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Attract the victim to open a rar file containing a video allegedly containing sexually explicit content. However, when users open a video, they are infected with malware."
+    }
+  ]
+}

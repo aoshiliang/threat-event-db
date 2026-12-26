@@ -1,0 +1,125 @@
+{
+  "name": "DEV-0270",
+  "timeline": [
+    {
+      "text": "Time of attack：2022/8",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",//外部攻击者
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Terminal of victim",//受害者终端
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",//机密性损失
+      "state_type": 1
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state":"Be invaded",//被入侵
+      "state_type":2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Serious impact I",//影响严重I
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Other terminals on the same network",//同一网络的其他终端
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other terminals on the same network",
+      "type": "sequence_asset",
+      "state": "被入侵",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 3,
+      "name": "更多使用者终端",
+      "type": "sequence_asset",
+      "state": "影响严重I",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":4,
+      "name": "服务器",
+      "type": "sequence_asset",
+      "state": "被入侵",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "发送钓鱼网站"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "投递伪装安装软件"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "下载安装器"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "下载并投递LNK"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "安装后门"
+    },
+    {
+      "source": "7",
+      "target": "8",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "上传信息到C2"
+    }
+  ]
+}

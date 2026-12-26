@@ -1,0 +1,236 @@
+{
+  "name": "The Swift attack ",
+  "timeline": [
+    {
+      "text": "Time of attack：2012 - 2013",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Juniper VPN Firewall",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Mail server in the DMZ",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 2,
+      "name": "Juniper VPN Firewall",
+      "type": "sequence_component",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 2,
+      "name": "Juniper VPN Firewall",
+      "type": "sequence_component",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 3,
+      "name": "Cisco ASA enterprise-class firewall",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 5,
+      "column": 3,
+      "name": "Cisco ASA enterprise-class firewall",
+      "type": "sequence_component",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 6,
+      "column": 3,
+      "name": "Cisco ASA enterprise-class firewall",
+      "type": "sequence_component",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 7,
+      "column": 3,
+      "name": "Management Server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 8,
+      "column": 3,
+      "name": "Management Server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "12",
+      "row": 9,
+      "column": 3,
+      "name": "Management Server",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "13",
+      "row": 7,
+      "column": 4,
+      "name": "FTP server",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "14",
+      "row": 8,
+      "column": 4,
+      "name": "SAA service server",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "15",
+      "row": 9,
+      "column": 4,
+      "name": "SAA service server",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Using Juniper ScreenOS Software Identity Authentication Vulnerability (CVE-2015-7755)"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Exploit the 'Eternal' series 0Day vulnerability"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Implant FEEDTROUGH persistence equipment"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Insert a backdoor to ZESTYLEAK or BARGLEE"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the EPICBANANA or EXTRABACON vulnerability to attack equipment"
+    },
+    {
+      "source": "6",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implement JETPLOW or SCREAMINGPLOW persistence equipment"
+    },
+    {
+      "source": "6",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant memory - only BANANAGLEE remote control Trojan"
+    },
+    {
+      "source": "6",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the 'Eternal' series 0Day vulnerability"
+    },
+    {
+      "source": "6",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Install DoublePulsar or Darkpulsar persistence equipment"
+    },
+    {
+      "source": "6",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Embed the backdoor payload generated by the DanderSpritz platform"
+    },
+    {
+      "source": "10",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the 'Eternal' series 0Day vulnerability"
+    },
+    {
+      "source": "11",
+      "target": "14",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the 'Eternal' series 0Day vulnerability"
+    },
+    {
+      "source": "12",
+      "target": "15",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Execute SQL script to dump confidential bank customer data in SAA business server"
+    }
+  ]
+}
+

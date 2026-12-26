@@ -1,0 +1,256 @@
+{
+  "name": "The DarkHotel attack",
+  "timeline": [
+    {
+      "text": "Time of attack：2020年初",
+      "row": 1
+    },
+    {
+      "text": "Time of attack：2020年4月",
+      "row": 3
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Sangfor SSL VPN server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Sangfor SSL VPN server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 2,
+      "name": "Sangfor SSL VPN server",
+      "type": "sequence_asset",
+      "state": "Serious impact",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 3,
+      "name": "Server VPN version upgrade function",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 3,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column": 3,
+      "name": "Common user terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 5,
+      "column": 3,
+      "name": "Terminal used by O&M personnel",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 6,
+      "column": 3,
+      "name": "Login credentials in the O&M terminal",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 6,
+      "column": 4,
+      "name": "Intranet management server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "12",
+      "row": 7,
+      "column": 4,
+      "name": "Intranet management server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "13",
+      "row": 8,
+      "column": 4,
+      "name": "Intranet service server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "14",
+      "row": 9,
+      "column": 4,
+      "name": "Intranet service server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "15",
+      "row": 10,
+      "column": 4,
+      "name": "Mail server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "16",
+      "row": 11,
+      "column": 4,
+      "name": "Mail server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Exploit the 0Day vulnerability of Sangfor SSL VPN service"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Install the remote control Trojan Horse"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Wait for the hijacked service of the VPN server to take effect at the scheduled time"
+    },
+    {
+      "source": "3",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Tamper with the VPN upgrade profile to replace the pointed new version of the software with the Thinmon backdoor program"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Wait for the VPN service whose connections are hijacked to take effect at the scheduled time"
+    },
+    {
+      "source": "5",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Download and install the Thinmon backdoor program"
+    },
+    {
+      "source": "5",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Download and install the Thinmon backdoor program"
+    },
+    {
+      "source": "5",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Steal local login credentials"
+    },
+    {
+      "source": "10",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Login with credentials"
+    },
+    {
+      "source": "10",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Throw the Thinmon backdoor"
+    },
+    {
+      "source": "10",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Leverage administrative server permissions"
+    },
+    {
+      "source": "10",
+      "target": "14",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Throw the Thinmon backdoor"
+    },
+    {
+      "source": "10",
+      "target": "15",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Leverage administrative server permissions"
+    },
+    {
+      "source": "10",
+      "target": "16",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Throw the Thinmon backdoor"
+    }
+  ]
+}
+

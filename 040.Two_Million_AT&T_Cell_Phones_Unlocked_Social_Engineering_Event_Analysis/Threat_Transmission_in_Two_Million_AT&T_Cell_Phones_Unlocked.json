@@ -1,0 +1,138 @@
+{
+  "name": "AT&T",
+  "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in Entire Systems"],
+      ["Involved Assets in Entire Systems"],
+      ["Affected Assets Beyond Entire Systems"]
+    ],
+    "edges": [
+      "Attack\n&Directly Affect",
+      "Threat\nTransmission",
+      "Threat\nTransmission",
+      "Threat\nTransmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2021/09",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim's cell phone",
+      "type": "sequence_asset",
+      "state": "data loss",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "Victim's cell phone",
+      "type": "sequence_asset",
+      "state": "system hacked",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 3,
+      "name": "Victim's bank account",
+      "type": "sequence_asset",
+      "state": "data loss",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 1,
+      "name": "Insider attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 2,
+      "name": "AT&T terminal",
+      "type": "sequence_asset",
+      "state": "system hacked",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 3,
+      "column":3,
+      "name": "The victim's mobile phone controlled by the terminal",
+      "type": "sequence_asset",
+      "state": "data loss",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Bribing AT&T employees to unlock"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Bribing AT&T employees to install custom malware and hacking tools"
+    },
+    {
+      "source": "2",
+      "target": "4",
+      "style_type": 5,
+      "direction": "vertical",
+      "label": ""
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "remote operation"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "install malware"
+    },
+    {
+      "source": "7",
+      "target": "8",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "remote operation"
+    }
+  ]
+}

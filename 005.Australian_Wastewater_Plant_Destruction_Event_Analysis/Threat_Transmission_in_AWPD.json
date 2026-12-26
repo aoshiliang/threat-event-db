@@ -1,0 +1,85 @@
+{
+  "name": "Leakage of sewage",
+  "timeline": [
+    {
+      "text": "Time of attack：2000/3",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "Internal attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Wireless radio, CADA controller and control software",
+      "type": "sequence_component",
+      "state": "Be abused",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "The computer control of sewage discharge",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Alarm",
+      "type": "sequence_component",
+      "state": "Be shut down",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "150 sewage pumping stations",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "stealing"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use tools"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 4,
+      "direction": "vertical",
+      "label": "(Use its own management functions)"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 4,
+      "direction": "vertical",
+      "label": "(Use its own management functions)"
+    }
+  ]
+}
+

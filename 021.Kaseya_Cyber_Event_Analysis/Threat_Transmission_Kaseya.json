@@ -1,0 +1,156 @@
+{
+  "name": "Kaseya",
+  "timeline": [
+    {
+      "text": "Time of attack：2021/07",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": " External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Admin server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": " External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "Admin server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 3,
+      "name": "Domain control server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 4,
+      "name": "Application server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 4,
+      "name": "Application server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":4,
+      "name": "Application server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 5,
+      "column":4,
+      "name": "Application server of MSP service provider",
+      "type": "sequence_asset",
+      "state": "Serious impact level III",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 5,
+      "column":5,
+      "name": "The client web site hosted in the application server",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    }
+  ],
+
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Scanning for vulnerabilities"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "0Day Vulnerability Using KASEYA Remote Monitoring and Management Software (CVE-2021-30116)"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use the administrator's access credentials to the domain control server"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Issue camouflage updates"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Turn off your antivirus software"
+    },
+    {
+      "source": "5",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Changing Firewall configuration"
+    },
+ {
+      "source": "5",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Copy the REVIL ransomware"
+    },
+ {
+      "source": "9",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Copy the REVIL ransomware"
+    }
+  ]
+}

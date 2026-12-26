@@ -1,0 +1,123 @@
+{
+  "name": "Wannacry勒索事件",
+  "timeline": [
+    {
+      "text": "攻击时间：",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 3,
+      "name": "All endpoints for that network segment",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 4,
+      "name": "A large number of terminals in the external network",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 4,
+      "name": "A large number of terminals in the external network",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":4,
+      "name": "A large number of terminals in the external network",
+      "type": "sequence_asset",
+      "state": "Blackmailed",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spread through phishing emails"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Gain access to the internal network"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using the MS17-010-SMB vulnerability diffusion"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Generates numerous 445-port connection requests"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Get host permissions"
+    },
+    {
+      "source": "5",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Encrypt user files"
+    }
+  ]
+}

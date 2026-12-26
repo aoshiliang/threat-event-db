@@ -1,0 +1,84 @@
+{
+  "name": "UNC2628",
+  "timeline": [
+    {
+      "text": "Time of attack：2021/02",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "User initial VPN permission",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "Consumer terminal",
+      "type": "sequence_asset",
+      "state": "Misappropriation",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Consumer terminal",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 4,
+      "name": "Other terminals in the network",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    }
+    ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Unknow"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Create a domain account with the user name 'spservice' "
+    },
+    {
+      "source": "2",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use Mimikatz "
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use PsExec"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Liquid",
+  "timeline": [
+    {
+      "text": "攻击事件：未知",
+      "row": 1
+    },
+   {
+      "text": "攻击事件：2021/08",
+      "row": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "DNS service operator terminal",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "DNS service operator terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "The provider's DNS server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "The provider's DNS server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+ {
+      "id": "6",
+      "row": 4,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 2,
+      "name": "Liquid Enterprise internal DNS server",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":3,
+      "name": "Liquid office terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+  {
+      "id": "9",
+      "row": 5,
+      "column":3,
+      "name": "Liquid office terminal",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+  {
+      "id": "10",
+      "row": 6,
+      "column":3,
+      "name": "Liquid office terminal",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+  {
+      "id": "11",
+      "row": 7,
+      "column":3,
+      "name": "vpn credentials for the wallet server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+  {
+      "id": "12",
+      "row": 7,
+      "column":4,
+      "name": "Liquid Wallet Server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+  {
+      "id": "13",
+      "row": 7,
+      "column":5,
+      "name": "Liquid Customer wallet property",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spread through phishing emails"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Install the remote Trojan"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Access with stolen DNS server credentials"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Maliciously tampering with the configuration of the DNS service"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Start synchronization with a malicious DNS configuration"
+    },
+    {
+      "source": "7",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "A DNS service is requested to be invoked using malicious intent"
+    },
+    {
+      "source": "7",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Return to a phishing site when visiting a normal site"
+    },
+    {
+      "source": "7",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using phishing websites to download stealing trojans"
+    },
+    {
+      "source": "7",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Stealing credentials"
+    },
+    {
+      "source": "11",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Access with stolen VPN credentials"
+    },
+    {
+      "source": "12",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Penetrate customer wallet keys"
+    }
+  ]
+}

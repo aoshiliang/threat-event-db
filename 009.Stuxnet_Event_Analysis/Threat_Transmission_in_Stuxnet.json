@@ -1,0 +1,261 @@
+{
+  "name": "The Stuxnet attack",
+  "timeline": [
+    {
+      "text": "Time of attack：2006 - 2010",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "User terminal of industrial network",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Other user terminals of industrial networks",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "User terminal of industrial network",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "The U disk in the industrial network",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other user terminals of industrial networks",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Other user terminals of industrial networks",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 6,
+      "column": 3,
+      "name": "Other user terminals of industrial networks",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 7,
+      "column": 3,
+      "name": "Other user terminals of industrial networks",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 7,
+      "column": 4,
+      "name": "The U disk in the industrial network",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 8,
+      "column": 4,
+      "name": "WinCC service host",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "12",
+      "row": 9,
+      "column": 4,
+      "name": "WinCC service host",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "13",
+      "row": 10,
+      "column": 4,
+      "name": "WinCC service host",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "14",
+      "row": 11,
+      "column": 4,
+      "name": "Industrial network printer",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "15",
+      "row": 12,
+      "column": 4,
+      "name": "Industrial network printer",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "16",
+      "row": 9,
+      "column": 5,
+      "name": "Uranium enrichment centrifuge equipment",
+      "type": "sequence_component",
+      "state": "Be destroyed",
+      "state_type": 2
+    }   
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Malicious removable media access by an external attacker"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Exploiting the Shortcut File Parsing Vulnerability (MS10-046)"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Implant the Stuxnet virus"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Infects the newly accessed removable media"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "Use the Shortcut file Resolution vulnerability (MS10-046) to implant Stuxnet virus into other user terminals of the industrial Network"
+    },
+    {
+      "source": "4",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant the Stuxnet virus"
+    },
+    {
+      "source": "4",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using RPC remote execution vulnerability MS-08-067"
+    },
+    {
+      "source": "4",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant the Stuxnet virus"
+    },
+    {
+      "source": "9",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Infects the newly accessed removable media"
+    },
+    {
+      "source": "10",
+      "target": "11",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "Newly infected U disk access, WinCC service host"
+    },
+    {
+      "source": "11",
+      "target": "12",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "Using the shortcut file parsing vulnerability (MS10-046), WinCC service host"
+    },
+    {
+      "source": "9",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant the Stuxnet virus,WinCC service host"
+    },
+    {
+      "source": "9",
+      "target": "14",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using the printer daemon service vulnerability MS10-061"
+    },
+    {
+      "source": "9",
+      "target": "15",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant the Stuxnet virus"
+    },
+    {
+      "source": "12",
+      "target": "16",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Modify the code sequence of PLC controller to interfere with centrifuge revolutions"
+    }
+  ]
+}
+

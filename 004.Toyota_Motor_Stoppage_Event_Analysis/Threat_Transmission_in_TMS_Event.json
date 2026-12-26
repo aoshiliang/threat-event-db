@@ -1,0 +1,100 @@
+{
+  "name": "The Toyota shutdown",
+  "timeline": [
+    {
+      "text": "攻击事件：2022/03",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim terminal",
+      "type": "sequence_asset",
+      "state": "be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Plastic parts and electronic components supplier assets",
+      "type": "sequence_asset",
+      "state": "be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 1,
+      "column": 3,
+      "name": "Associated server",
+      "type": "sequence_asset",
+      "state": "Be closed",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 1,
+      "column": 4,
+      "name": "14 factories in Japan",
+      "type": "sequence_asset",
+      "state": "stop the operation",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 4,
+      "name": "28 production lines in Japan",
+      "type": "sequence_asset",
+      "state": "stop the operation",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Attacking Toyota Systems"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Unknown"
+    },
+    {
+      "source": "2",
+      "target": "4",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "Forcing the victim to shut down the server"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "Unable to provide service"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "Unable to provide service"
+    }
+  ]
+}

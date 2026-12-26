@@ -1,0 +1,101 @@
+{
+  "name": "Greek eavesdropping",
+  "timeline": [
+    {
+      "text": "Time of attack：2004",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Victim More terminal",
+      "type": "sequence_asset",
+      "state": "Be destroyed",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "Victim More terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Victim (Greek) switch",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 4,
+      "name": "Listening to the victim's phone",
+      "type": "sequence_asset",
+      "state": "Be listening",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spread through phishing emails"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Obtain illegal credentials"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "scan"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Install unauthorized software"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Upload Listening Content"
+    }
+  ]
+}
+

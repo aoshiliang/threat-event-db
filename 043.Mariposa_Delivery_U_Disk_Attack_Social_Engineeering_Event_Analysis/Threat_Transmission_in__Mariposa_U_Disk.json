@@ -1,0 +1,101 @@
+{
+  "name": "Mariposa",
+ "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in\n&Entire Systems"],
+      ["Involved Assets\n&in Entire Systems"],
+      ["Affected Assets Beyond\n&Entire Systems"]
+    ],
+    "edges": [
+     "Attack\n&Directly Affect",
+     "Threat\n&Transmission",
+     "Threat\n&Transmission",
+      "Threat\n&Transmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2010/2",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "An instructor's USB drive",
+      "type": "sequence_asset",
+      "state": "Not",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "employee laptop",
+       "type": "sequence_asset",
+      "state": "System loss",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 1,
+      "column": 4,
+      "name": "corporate network",
+      "type": "sequence_asset",
+      "state": "System loss",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 4,
+      "name": "corporate company",
+      "type": "sequence_asset",
+      "state": "System loss",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Deliver Mariposa"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Share USB devices at industry conferences"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Impact diffusion"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Impact diffusion"
+    }
+  ]
+}

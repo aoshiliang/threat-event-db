@@ -1,0 +1,175 @@
+{
+  "name": "Raccoon",
+  "timeline": [
+   {
+      "text": "攻击事件：2022/06",
+      "row": 1
+    },
+     {
+      "text": "攻击事件：2022/06",
+      "row": 2
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 2,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 2,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 2,
+      "name": "User terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 2,
+      "column":3,
+      "name": "Management server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 2,
+      "column":4,
+      "name": "Tor Relays",
+      "type": "sequence_asset",
+      "state": "Compromised",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 3,
+      "column":4,
+      "name": "Binance",
+      "type": "sequence_asset",
+      "state": "Compromised",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 4,
+      "column":4,
+      "name": "BitApps",
+      "type": "sequence_asset",
+      "state": "Compromised",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Send an encrypted url to telegram"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Upload Raccoon core server"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type":1,
+      "direction": "horizontal",
+      "label": "Upload the C2 server tool"
+    },
+    {
+      "source": "3",
+      "target": "6",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Gate Proxy is obtained after decryption"
+    },
+    {
+      "source": "3",
+      "target": "7",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Gate Proxy"
+    },
+    {
+      "source": "4",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Unknown"
+    },
+  {
+      "source": "8",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Uploading "
+    },
+  {
+      "source": "8",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Uploading "
+    },
+  {
+      "source": "8",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": ""
+    }
+  ]
+}

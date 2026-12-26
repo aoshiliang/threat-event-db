@@ -1,0 +1,84 @@
+{
+  "name": "Twitter Bitcoin scam",
+  "timeline": [
+    {
+      "text": "攻击事件：2020/07",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Well-known Twitter accounts (individuals and companies)",
+      "type": "sequence_asset",
+      "state": "Stolen from",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Well-known Twitter accounts",
+      "type": "sequence_asset",
+      "state": "Influence seriously",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "Twitter account",
+      "type": "sequence_asset",
+      "state": "The level has been modified",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Victim Bitcoin",
+      "type": "sequence_asset",
+      "state": "Be taken in",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Stealing millions of followers of well-known accounts to promote bitcoin scams"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Use the tool to change the account"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Use Twitter admin tools"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "The Posting consists of enticing users to send bitcoins to a specific cryptocurrency wallet"
+    }
+  ]
+}

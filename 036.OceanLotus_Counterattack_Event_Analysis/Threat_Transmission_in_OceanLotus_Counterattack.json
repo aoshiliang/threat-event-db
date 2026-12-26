@@ -1,0 +1,100 @@
+{
+  "name": "OceanLotus",
+  "timeline": [
+    {
+      "text": "攻击时间：2016/4",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Intranet hosts for open web services",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Other hosts on the intranet",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other hosts in the intranet",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Harpoon-style phishing"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Delivered to OceanLotus Encryptor"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Using the Cobalt Strike attack framework"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "(Use the fake flash upgrade package）"
+    },
+    {
+      "source": "3",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Gathering Information "
+    }
+  ]
+}

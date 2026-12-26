@@ -1,0 +1,155 @@
+{
+  "name": "孟加拉央行被盗事件",
+  "timeline": [
+    {
+      "text": "攻击时间：",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 3,
+      "name": "server",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 4,
+      "name": "SWIFT server area",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 4,
+      "name": "SWIFT server area",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":4,
+      "name": "SWIFT server area",
+      "type": "sequence_asset",
+      "state": "tampered",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 5,
+      "column":4,
+      "name": "SWIFT server area",
+      "type": "sequence_asset",
+      "state": "Severe impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 6,
+      "column":4,
+      "name": "SWIFT server area",
+      "type": "sequence_asset",
+      "state": "Stolen",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spread through phishing emails"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Gain access to the internal network"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use Remote Command Execution (RCE) vulnerability"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Full network scanning"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use Remote Command Execution (RCE) vulnerability"
+    },
+    {
+      "source": "5",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Tampering with visible content"
+    },
+    {
+      "source": "5",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Manipulating data"
+    },
+    {
+      "source": "5",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Stealing funds"
+    }
+  ]
+}

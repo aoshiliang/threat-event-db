@@ -1,0 +1,116 @@
+{
+  "name": "Water Companies",
+  "timeline": [
+    {
+      "text": "Time of attack：2021/2",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "The website of the water contractor",
+      "type": "sequence_component",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "The website of the water contractor",
+      "type": "sequence_component",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Browse the host of the website",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Browse the host of the website",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Municipal water treatment systems",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Municipal water treatment systems",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Network scanning"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Implant malicious code"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Implant Trojans"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Gathering Information"
+    },
+    {
+      "source": "3",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Take advantage of TeamViewer"
+    },
+    {
+      "source": "3",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Change the sodium hydroxide content from 100 parts per million to 11100 parts per million"
+    }
+  ]
+}

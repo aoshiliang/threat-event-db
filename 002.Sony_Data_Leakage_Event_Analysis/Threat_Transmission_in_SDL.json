@@ -1,0 +1,68 @@
+{
+  "name": "The SONY hack",
+  "timeline": [
+    {
+      "text": "攻击事件：2014/11/24",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Over 100TB of data",
+      "type": "sequence_asset",
+      "state": "Stolen from",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "Film promotion ",
+      "type": "sequence_asset",
+      "state": "Influenced",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Reputation",
+      "type": "sequence_asset",
+      "state": "Influenced",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Unknown"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "Causing the victim to cancel a media meeting about the film's New York premiere"
+    },
+    {
+      "source": "2",
+      "target": "4",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "The victims are suing SONY Pictures for not protecting employee data that was leaked by hackers"
+    }
+  ]
+}

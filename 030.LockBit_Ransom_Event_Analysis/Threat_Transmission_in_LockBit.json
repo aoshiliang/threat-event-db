@@ -1,0 +1,187 @@
+{
+  "name": "LockBit",
+  "timeline": [
+    {
+      "text": "Time of attack：2022/04/20",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Management server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Management server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Domain control server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Domain control server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 2,
+      "column": 4,
+      "name": "A server under domain control server authority",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column":4,
+      "name": "A server under domain control server authority",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+  {
+      "id": "8",
+      "row": 4,
+      "column": 1,
+      "name": "External attacker",
+      "type": "sequence_person"
+    },
+     {
+      "id": "9",
+      "row": 4,
+      "column":2,
+      "name": "Management server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 4,
+      "column":3,
+      "name": "Domain control server",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 4,
+      "column":4,
+      "name": "File server",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    },
+    {
+      "id": "12",
+      "row": 5,
+      "column":4,
+      "name": "Application Server",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Network Scan"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Utilize the RDP service"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "The management function of this server is used to collect information"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send Mimikatz"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Information collection"
+    },
+    {
+      "source": "5",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send Mimikatz"
+    },
+ {
+      "source": "8",
+      "target": "9",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Deliver the Psexec and Lockbit ransomware"
+    },
+ {
+      "source": "9",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Deliver the Lockbit ransomware"
+    },
+ {
+      "source": "10",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Deliver the Lockbit ransomware"
+    },
+ {
+      "source": "10",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Deliver the Lockbit ransomware"
+    }
+  ]
+}

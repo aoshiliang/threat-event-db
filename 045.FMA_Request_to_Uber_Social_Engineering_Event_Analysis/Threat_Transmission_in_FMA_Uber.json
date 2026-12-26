@@ -1,0 +1,140 @@
+{
+  "name": "Uber",
+ "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in\n&Entire Systems"],
+      ["Involved Assets\n&in Entire Systems"],
+      ["Affected Assets Beyond\n&Entire Systems"]
+    ],
+    "edges": [
+     "Attack\n&Directly Affect",
+     "Threat\n&Transmission",
+     "Threat\n&Transmission",
+      "Threat\n&Transmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2022/9",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Employee terminals",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Slack Server",
+      "type": "sequence_asset",
+      "state": "Possible loss of data",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "technology systems",
+      "type": "sequence_asset",
+      "state": "Possible loss of data",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Amazon Web Services",
+      "type": "sequence_asset",
+      "state": "Possible loss of data",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Google clouds",
+      "type": "sequence_asset",
+      "state": "Possible loss of data",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 6,
+      "column": 3,
+      "name": "VMware systems",
+      "type": "sequence_asset",
+      "state": "Possible loss of data",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Initiate multiple MFA requests and pretend to be Uber's IT support staff to convince employees to accept MFA requests"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    },
+    {
+      "source": "3",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    },
+    {
+      "source": "3",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    },
+    {
+      "source": "3",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    }
+  ]
+}

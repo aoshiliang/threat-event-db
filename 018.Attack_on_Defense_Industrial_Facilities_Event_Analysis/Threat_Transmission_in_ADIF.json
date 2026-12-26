@@ -1,0 +1,171 @@
+{
+  "name": "ThreatNeedle",
+  "timeline": [
+    {
+      "text": "Time of attack：2020/5",
+      "row": 1
+    },
+    {
+      "text": "Time of attack：2020/7",
+      "row": 3
+    },
+    {
+      "text": "Time of attack：2020/7",
+      "row": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 3,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "3",
+      "row": 4,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 1,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 2,
+      "name": "Terminal of victim",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 2,
+      "name": "Administrator terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 2,
+      "name": "The infected host",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 2,
+      "column": 3,
+      "name": "Other hosts in the same department",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 3,
+      "column": 3,
+      "name": "Router",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 4,
+      "column": 3,
+      "name": "Router",
+      "type": "sequence_component",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 4,
+      "column": 4,
+      "name": "Hosts in a restricted network",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spear phishing"
+    },
+    {
+      "source": "1",
+      "target": "5",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Use Word document macro malicious code"
+    },
+    {
+      "source": "2",
+      "target": "6",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Use ThreatNeedle"
+    },
+    {
+      "source": "3",
+      "target": "7",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Send PuTTy PSCP"
+    },
+    {
+      "source": "5",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send ThreatNeedle"
+    },
+    {
+      "source": "6",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use the credentials of the administrator to log in to the router"
+    },
+    {
+      "source": "7",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Delivering Malware"
+    },
+    {
+      "source": "10",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Delivering Malware"
+    }
+  ]
+}
+

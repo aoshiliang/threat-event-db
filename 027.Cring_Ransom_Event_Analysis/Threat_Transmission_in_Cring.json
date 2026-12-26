@@ -1,0 +1,133 @@
+{
+  "name": "cring ransomware",
+  "timeline": [
+    {
+      "text": "Time of attack：2021/5",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "VPN Server",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "VPN Server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "Office area terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Office area terminal",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 4,
+      "name": "Domain control server",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 4,
+      "column": 4,
+      "name": "Other terminals in the monitoring area",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 5,
+      "column": 4,
+      "name": "Other equipment in the organization's network",
+      "type": "sequence_asset",
+      "state": "Be held to ransom",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Network scanning"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Exploit the CVE-2018-13379 vulnerability"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Use the obtained username and password"
+    },
+    {
+      "source": "3",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Send Mimikatz"
+    },
+    {
+      "source": "5",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Means of attack unknown"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "(Send Trojans and powershell scripts)"
+    },
+    {
+      "source": "7",
+      "target": "8",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "(Drop cring ransomware)"
+    }
+  ]
+}
+

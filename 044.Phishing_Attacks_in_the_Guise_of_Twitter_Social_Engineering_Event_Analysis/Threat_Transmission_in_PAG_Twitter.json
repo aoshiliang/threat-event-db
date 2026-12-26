@@ -1,0 +1,92 @@
+{
+  "name": "Twitter",
+ "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in\n&Entire Systems"],
+      ["Involved Assets\n&in Entire Systems"],
+      ["Affected Assets Beyond\n&Entire Systems"]
+    ],
+    "edges": [
+     "Attack\n&Directly Affect",
+     "Threat\n&Transmission",
+     "Threat\n&Transmission",
+      "Threat\n&Transmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2020/7",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "The terminal of Twitter employees",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 3,
+      "name": "High-value Twitter accounts",
+      "type": "sequence_asset",
+      "state": "Data loss",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 4,
+      "name": "Follower's terminal",
+      "type": "sequence_asset",
+      "state": "No change",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Disguised as employees of Twitter's IT department, legitimate Twitter employees are contacted by phone, who need to check the VPN and direct the employee to a phishing site that looks “identical” to the Twitter IT page"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Destroy transfer"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 4,
+      "direction": "horizontal",
+      "label": "These followers are asked to send Bitcoin to a specific cryptocurrency wallet with a promise to return it double"
+    }
+  ]
+}

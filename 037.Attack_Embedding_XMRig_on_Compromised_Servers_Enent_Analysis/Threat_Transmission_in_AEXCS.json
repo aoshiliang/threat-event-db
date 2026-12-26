@@ -1,0 +1,116 @@
+{
+  "name": "XMRig挖矿木马",
+  "timeline": [
+    {
+      "text": "攻击时间：2021/2",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "server with SSH protocol",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "server with SSH protocol",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "server with SSH protocol",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Other servers in the intranet",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other servers in the intranet",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Other servers in the intranet",
+      "type": "sequence_asset",
+      "state": "Log purge",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Scan ports"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Violence crack"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Deliver Trojan files"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Violence in the cracking of the SSH protocol"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Deliver XMRig"
+    },
+    {
+      "source": "4",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Clear the log file"
+    }
+  ]
+}

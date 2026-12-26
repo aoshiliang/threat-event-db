@@ -1,0 +1,214 @@
+{
+  "name": "Ramsay",
+  "timeline": [
+    {
+      "text": "Time of attack：2019/05",
+      "row": 1
+    },
+    {
+      "text": "Time of attack：2020/03",
+      "row": 6
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "  External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column":2 ,
+      "name": "Non-confidential Intranet user terminal",
+      "type": "sequence_asset",
+      "state": "Being attacked",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 1,
+      "name": "  External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "4",
+      "row": 2,
+      "column": 2,
+      "name": "Non-confidential Intranet user terminal",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 2,
+      "column": 3,
+      "name": "More user terminals in the unclassified Intranet",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 3,
+      "column": 3,
+      "name": "More user terminals in the unclassified Intranet",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 3,
+      "column": 4,
+      "name": "A user terminal in a classified Intranet",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 4,
+      "column":4,
+      "name": "A user terminal in a classified Intranet",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+   {
+      "id": "9",
+      "row": 5,
+      "column":4,
+      "name": "A user terminal in a classified Intranet",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    },
+   {
+      "id": "10",
+      "row": 6,
+      "column": 1,
+      "name": "  External attackers",
+      "type": "sequence_person"
+    },
+   {
+      "id": "11",
+      "row": 6,
+      "column":2,
+      "name": "A user terminal in a classified Intranet",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+   {
+      "id": "12",
+      "row": 6,
+      "column":3,
+      "name": "The common software program stored in the terminal of the secret network",
+      "type": "sequence_asset",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+   {
+      "id": "13",
+      "row": 6,
+      "column":4,
+      "name": "Isolate the user's USB key from the network",
+      "type": "sequence_component",
+      "state": "Be invaded",
+      "state_type": 2
+    },
+   {
+      "id": "14",
+      "row": 7,
+      "column":4,
+      "name": "Isolate user terminals in the network",
+      "type": "sequence_asset",
+      "state": "Serious impact level II",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Spread through phishing emails"
+    },
+    {
+      "source": "3",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Release the Ramsay.V1 Trojan"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the Eternal series vulnerability"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Unknown"
+    },
+    {
+      "source": "6",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "The terminal of non-secret Intranet is used as a springboard"
+    },
+    {
+      "source": "6",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Exploit the Eternal series vulnerability"
+    },
+ {
+      "source": "6",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Password explosion"
+    },
+ {
+      "source": "10",
+      "target": "11",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Release the Ramsay.V2 Trojan"
+    },
+ {
+      "source": "11",
+      "target": "12",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "The normal software program is bound to the Trojan"
+    },
+ {
+      "source": "12",
+      "target": "13",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "The Ramsay.V2 Trojan is copied"
+    },
+ {
+      "source": "13",
+      "target": "14",
+      "style_type": 2,
+      "direction": "vertical",
+      "label": "The Ramsay.V2 Trojan is carried and spread to isolate the user terminals in the network"
+    }
+  ]
+}

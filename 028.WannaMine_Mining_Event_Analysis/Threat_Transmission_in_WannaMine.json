@@ -1,0 +1,180 @@
+{
+  "name": "WannaMine挖矿木马",
+  "timeline": [
+    {
+      "text": "攻击时间：2019/12",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attackers",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 2,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "4",
+      "row": 3,
+      "column": 2,
+      "name": "Victim endpoint",
+      "type": "sequence_asset",
+      "state": "Serious impact level I",
+      "state_type": 2
+    },
+    {
+      "id": "5",
+      "row": 3,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "6",
+      "row": 4,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "7",
+      "row": 5,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "8",
+      "row": 6,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "9",
+      "row": 7,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Loss of confidentiality",
+      "state_type": 2
+    },
+    {
+      "id": "10",
+      "row": 8,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Invaded",
+      "state_type": 2
+    },
+    {
+      "id": "11",
+      "row": 9,
+      "column": 3,
+      "name": "Other hosts on the same network",
+      "type": "sequence_asset",
+      "state": "Log purge",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Harpoon-style phishing"
+    },
+    {
+      "source": "1",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Deliver PowerShell scripts"
+    },
+    {
+      "source": "1",
+      "target": "4",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "Delivery to Mimikatz"
+    },
+    {
+      "source": "4",
+      "target": "5",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Scan the 135 port number"
+    },
+    {
+      "source": "4",
+      "target": "6",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Take advantage of WMI"
+    },
+    {
+      "source": "4",
+      "target": "7",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Scan the 445 port number"
+    },
+    {
+      "source": "4",
+      "target": "8",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "exploit the SMB"
+    },
+    {
+      "source": "4",
+      "target": "9",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Scan for Eternal Blue vulnerability"
+    },
+    {
+      "source": "4",
+      "target": "10",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Scan for Eternal Blue vulnerability"
+    },
+    {
+      "source": "4",
+      "target": "11",
+      "style_type": 2,
+      "direction": "horizontal",
+      "label": "Clear the log file"
+    }
+  ]
+}

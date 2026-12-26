@@ -1,0 +1,69 @@
+{
+  "name": "LAPSUS$",
+  "header": {
+    "timeline": "Time",
+    "nodes": [
+      "Threat Source",
+      ["Directly Affected Assets"],
+      ["Indirectly Affected Assets in Entire Systems"],
+      ["Involved Assets in Entire Systems"],
+      ["Affected Assets Beyond Entire Systems"]
+    ],
+    "edges": [
+      "Attack\n&Directly Affect",
+      "Threat\nTransmission",
+      "Threat\nTransmission",
+      "Threat\nTransmission"
+    ]
+  },
+  "legend": ["Threat Source&Model","Asserts","Direct Attack Effect","Indirect Attack Effect","Direct Operation Effect","Indirect Operation Effect","State Transfer","Normal","Abnormal"],
+  "timeline": [
+    {
+      "text": "Time of Attack：2022/03",
+      "row": 1
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "row": 1,
+      "column": 1,
+      "name": "External attacker",
+      "type": "sequence_person"
+    },
+    {
+      "id": "2",
+      "row": 1,
+      "column": 2,
+      "name": "Client terminal",
+      "type": "sequence_asset",
+      "state": "system hacked",
+      "state_type": 2
+    },
+    {
+      "id": "3",
+      "row": 1,
+      "column": 3,
+      "name": "Service provider",
+      "type": "sequence_asset",
+      "state": "system hacked;data loss",
+      "state_type": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "1",
+      "target": "2",
+      "style_type": 3,
+      "direction": "horizontal",
+      "label": "Bribing internal employees to install AnyDesk or other remote management software"
+    },
+    {
+      "source": "2",
+      "target": "3",
+      "style_type": 1,
+      "direction": "horizontal",
+      "label": "control remote software"
+    }
+  ]
+}
