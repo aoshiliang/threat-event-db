@@ -6,6 +6,11 @@
 
 <p align="center">SoS Threat Model</p>
 
+<p align="center">
+  by <strong>Shiliang Ao</strong> (Harbin Institute of Technology)<br>
+  <strong>&amp; Antiy Technology Group Co., Ltd.</strong>
+</p>
+
 ## Overview
 
 This database contains analyses of 47 representative threat events. The study reconstructs the events at the tactical and technical levels using the MITRE ATT&CK framework and examines the propagation of threat effects using our proposed threat transmission modeling methodology.
