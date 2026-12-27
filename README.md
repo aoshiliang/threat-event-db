@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.png" alt="Threat Event Database logo" width="220">
+  <img src="./SoS_Threat_Model_LOGO.png" alt="SoS Threat Model Logo" width="300">
 </p>
 
 <h1 align="center">Threat Event Database</h1>
